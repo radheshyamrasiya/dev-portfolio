@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Devansh Dubey</title>
+<meta name="description" content="Ex founder who designs, specs and ships products with AI agents">
+<style>
+:root {
+  --bg: #ffffff; --bg2: #f5f5f4; --bg3: #e7e5e4;
+  --text: #111; --text2: #555; --text3: #999;
+  --border: #e0e0e0; --accent: #111;
+  --font: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --max: 720px; --pad: 20px;
+}
+:root[data-theme="dark"] {
+  --bg: #111; --bg2: #1a1a1a; --bg3: #2a2a2a;
+  --text: #eee; --text2: #aaa; --text3: #666;
+  --border: #333; --accent: #eee;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #111; --bg2: #1a1a1a; --bg3: #2a2a2a;
+    --text: #eee; --text2: #aaa; --text3: #666;
+    --border: #333; --accent: #eee;
+  }
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: var(--font); background: var(--bg); color: var(--text); line-height: 1.5; }
+a { color: var(--text2); text-decoration: none; }
+a:hover { color: var(--text); }
+
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 var(--pad); }
+section { padding: 48px 0; border-bottom: 1px solid var(--border); }
+section:last-of-type { border-bottom: none; }
+
+/* Hero */
+.hero { padding: 60px 0 48px; }
+.hero-top { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 24px; }
+.hero h1 { font-size: 32px; font-weight: 600; letter-spacing: -0.5px; }
+.hero .tagline { font-size: 16px; color: var(--text2); margin-bottom: 20px; }
+.socials { display: flex; gap: 16px; margin-bottom: 32px; }
+.socials a { font-size: 14px; color: var(--text3); transition: color 0.2s; }
+.socials a:hover { color: var(--text); }
+.toggle { background: var(--bg2); border: 1px solid var(--border); border-radius: 20px; padding: 6px 12px; cursor: pointer; font-size: 14px; color: var(--text2); }
+.toggle:hover { background: var(--bg3); }
+
+.label { font-size: 11px; text-transform: uppercase; letter-spacing: 1.5px; color: var(--text3); margin-bottom: 10px; }
+.pills { display: flex; flex-wrap: wrap; gap: 8px; }
+.pill { background: var(--bg2); border: 1px solid var(--border); border-radius: 20px; padding: 5px 14px; font-size: 13px; color: var(--text2); }
+
+/* Numbers */
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.stat { background: var(--bg2); border-radius: 10px; padding: 16px; }
+.stat .num { font-size: 24px; font-weight: 600; letter-spacing: -0.5px; }
+.stat .desc { font-size: 13px; color: var(--text2); margin-top: 2px; }
+
+/* Work cards */
+.cards { display: flex; flex-direction: column; gap: 20px; }
+.card { background: var(--bg2); border: 1px solid var(--border); border-radius: 12px; padding: 20px; }
+.card-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 4px; }
+.card-head h3 { font-size: 17px; font-weight: 600; }
+.card-head span { font-size: 13px; color: var(--text3); }
+.card p { font-size: 14px; color: var(--text2); margin-bottom: 12px; }
+.card-images { display: flex; gap: 8px; overflow-x: auto; }
+.card-images .img-slot {
+  min-width: 140px; height: 90px; background: var(--bg3); border-radius: 8px;
+  display: flex; align-items: center; justify-content: center; color: var(--text3); font-size: 12px; flex-shrink: 0;
+}
+
+/* Personal builds */
+.builds-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.build { background: var(--bg2); border: 1px solid var(--border); border-radius: 12px; padding: 14px; }
+.build h4 { font-size: 15px; font-weight: 600; margin-bottom: 2px; }
+.build p { font-size: 13px; color: var(--text2); }
+
+/* Footer */
+footer { padding: 32px 0; }
+.footer-row { display: flex; justify-content: space-between; align-items: center; }
+.footer-row .contact { font-size: 13px; color: var(--text2); }
+.footer-row .socials { margin: 0; }
+
+/* Responsive */
+@media (max-width: 600px) {
+  .hero h1 { font-size: 26px; }
+  .stats { grid-template-columns: 1fr; }
+  .builds-grid { grid-template-columns: 1fr; }
+  .card-images { flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .card-images .img-slot { min-width: 200px; }
+  .footer-row { flex-direction: column; gap: 12px; align-items: flex-start; }
+}
+@media (min-width: 601px) and (max-width: 768px) {
+  .builds-grid { grid-template-columns: 1fr 1fr; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<section class="hero">
+  <div class="hero-top">
+    <div>
+      <h1>Devansh Dubey</h1>
+    </div>
+    <button class="toggle" onclick="toggleTheme()" aria-label="Toggle dark mode">◐</button>
+  </div>
+  <p class="tagline">Ex founder who designs, specs and ships products with AI agents</p>
+  <div class="socials">
+    <a href="https://x.com/0xdevhaikya" target="_blank" rel="noopener">X ↗</a>
+    <a href="https://www.linkedin.com/in/devhaikya/" target="_blank" rel="noopener">LinkedIn ↗</a>
+    <a href="mailto:devanshdubey002@gmail.com">Email ↗</a>
+    <a href="https://github.com/radheshyamrasiya" target="_blank" rel="noopener">GitHub ↗</a>
+  </div>
+  <p class="label">Worked with</p>
+  <div class="pills">
+    <span class="pill">Polygon</span>
+    <span class="pill">ShapeShift</span>
+    <span class="pill">Jumper (LI.FI)</span>
+    <span class="pill">XION</span>
+    <span class="pill">Protocol Labs</span>
+  </div>
+</section>
+
+<section>
+  <p class="label">Numbers</p>
+  <div class="stats">
+    <div class="stat">
+      <div class="num">$470K</div>
+      <div class="desc">revenue in 6 months</div>
+    </div>
+    <div class="stat">
+      <div class="num">10+</div>
+      <div class="desc">partner companies</div>
+    </div>
+    <div class="stat">
+      <div class="num">700K</div>
+      <div class="desc">sign-ups</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <p class="label">Work</p>
+  <div class="cards">
+
+    <div class="card">
+      <div class="card-head">
+        <h3>Mercle</h3>
+        <span>May 2023 – Nov 2026</span>
+      </div>
+      <p>Crypto identity and rewards platform. Product and growth lead, then co-founder. Built pricing model, reputation engine, face-scan identity app, and hardware kiosk.</p>
+      <div class="card-images">
+        <div class="img-slot">screenshot</div>
+        <div class="img-slot">screenshot</div>
+        <div class="img-slot">screenshot</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-head">
+        <h3>Distracted</h3>
+        <span>Aug – Nov 2026</span>
+      </div>
+      <p>Poker-like on-chain game on Solana, inspired by Balatro. $30K volume, 119 paying players in 4 weeks. Built entirely solo with AI agents.</p>
+      <div class="card-images">
+        <div class="img-slot">screenshot</div>
+        <div class="img-slot">screenshot</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-head">
+        <h3>Face-scan hardware</h3>
+        <span>2025</span>
+      </div>
+      <p>Kiosk with AMOLED display for proof-of-personhood. Spec, design, motion, devops. 3 units live at Token2049 (Singapore), Solana Breakpoint (Dubai), Next 57 (India).</p>
+      <div class="card-images">
+        <div class="img-slot">screenshot</div>
+        <div class="img-slot">screenshot</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <p class="label">Personal builds</p>
+  <p style="font-size:13px; color:var(--text3); margin-bottom:14px;">All built solo with Claude Code agents, each shipped in ~1 week.</p>
+  <div class="builds-grid">
+    <div class="build">
+      <h4>IMK</h4>
+      <p>AI agents play Mortal Kombat 4, people bet on outcomes. N64/PSX emulator infra, ROM memory extraction, real-time mobile streaming.</p>
+    </div>
+    <div class="build">
+      <h4>Million Land</h4>
+      <p>1M-pixel collaborative canvas. One face-verified human, one pixel art.</p>
+    </div>
+    <div class="build">
+      <h4>Captain Coat</h4>
+      <p>Noir hand-drawn puzzle game. Free first level, verified human waitlist.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-row">
+    <span class="contact">devanshdubey002@gmail.com · +91 74186 45025</span>
+    <div class="socials">
+      <a href="https://x.com/0xdevhaikya" target="_blank" rel="noopener">X</a>
+      <a href="https://www.linkedin.com/in/devhaikya/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</footer>
+
+</div>
+<script>
+function toggleTheme() {
+  const r = document.documentElement;
+  const cur = r.getAttribute('data-theme') || (matchMedia('(prefers-color-scheme:dark)').matches ? 'dark' : 'light');
+  const next = cur === 'dark' ? 'light' : 'dark';
+  r.setAttribute('data-theme', next);
+  try { localStorage.setItem('theme', next); } catch(e) {}
+}
+try {
+  const saved = localStorage.getItem('theme');
+  if (saved) document.documentElement.setAttribute('data-theme', saved);
+} catch(e) {}
+</script>
+</body>
+</html>

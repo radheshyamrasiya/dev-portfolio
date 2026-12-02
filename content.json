@@ -1,0 +1,81 @@
+{
+  "name": "Devansh Dubey",
+  "tagline": "Ex founder who designs, specs and ships products with AI agents",
+  "location": "Bengaluru, India",
+  "email": "devanshdubey002@gmail.com",
+  "phone": "+91 74186 45025",
+  "socials": {
+    "x": "https://x.com/0xdevhaikya",
+    "linkedin": "https://www.linkedin.com/in/devhaikya/",
+    "github": "https://github.com/radheshyamrasiya"
+  },
+  "worked_with": ["Polygon", "ShapeShift", "Jumper (LI.FI)", "XION", "Protocol Labs"],
+  "numbers": [
+    { "value": "$470K", "label": "revenue in 6 months" },
+    { "value": "10+", "label": "partner companies" },
+    { "value": "700K", "label": "sign-ups" }
+  ],
+  "work": [
+    {
+      "title": "Mercle",
+      "dates": "May 2023 – Nov 2026",
+      "role": "Product (2025+2026) & Growth (2023-2024) Lead",
+      "description": "Crypto identity and rewards platform backed by Protocol Labs and co-founders of Polygon and Biconomy.",
+      "highlights": [
+        "Delivered for 10+ partner companies: Polygon, ShapeShift, Jumper (LI.FI), XION (100K+ users)",
+        "Built usage-based pricing (per-mint fees + client contracts) → $470K revenue in six months",
+        "Grew to 700K sign-ups, 250K mints on-chain, X from 700 to 110K. Led team of 6",
+        "On-chain reputation engine: UI + architecture, parsed 50M+ txns across 6 chains",
+        "Face-scan identity app (iOS & Android): specs and final designs → 5,000+ face verified, 56% of installs",
+        "Face-scanning hardware: spec, design, AMOLED motion, devops. 3 units live at Token2049, Solana Breakpoint, Next 57",
+        "Reward distribution: specs and design, onboarded 4 protocols. $2M+ rewards distributed on-chain",
+        "Led community round that raised $250K from own users",
+        "Took over app + backend completely solo starting 2026"
+      ],
+      "images_needed": ["dashboard", "mobile app", "kiosk"]
+    },
+    {
+      "title": "Distracted",
+      "dates": "Aug 2026 – Nov 2026",
+      "role": "Co-founder",
+      "description": "Poker-like on-chain game on Solana. Inspired by Balatro. Spun out from Mercle.",
+      "highlights": [
+        "110 paying players, $30K playing volume in the first four weeks",
+        "Built entirely solo with AI agents — game rules, UI/UX, smart contract specs, backend, devops",
+        "Launched 4 times trying different versions until one worked"
+      ],
+      "images_needed": ["gameplay", "landing page"]
+    },
+    {
+      "title": "Face-scan hardware",
+      "dates": "2025",
+      "description": "Kiosk with AMOLED display for proof-of-personhood. Spec, design, motion, devops. 3 units live at Token2049 (Singapore), Solana Breakpoint (Dubai), Next 57 (India).",
+      "images_needed": ["kiosk at event", "app screen"]
+    }
+  ],
+  "personal_builds": [
+    {
+      "title": "IMK",
+      "description": "AI agents play Mortal Kombat 4, people bet on outcomes. N64/PSX emulator infra, ROM memory extraction, real-time mobile streaming."
+    },
+    {
+      "title": "Million Land",
+      "description": "1M-pixel collaborative canvas. One face-verified human, one pixel art."
+    },
+    {
+      "title": "Captain Coat",
+      "description": "Noir hand-drawn puzzle game. Free first level, verified human waitlist."
+    }
+  ],
+  "education": {
+    "degree": "B.Tech, CSE with specialization in Bioinformatics",
+    "school": "VIT Vellore",
+    "cgpa": "9.0",
+    "years": "2020 – 2024"
+  },
+  "design_references": [
+    "https://umangverma.com/ — clean minimal text-first",
+    "https://www.ohshin.dev/ — dark moody hacker aesthetic",
+    "https://www.piyushjain.in/ — bold typography, colorful art, logo row"
+  ]
+}
